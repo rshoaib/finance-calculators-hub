@@ -34,3 +34,8 @@ build_output.txt
 
 # local scratch (one-off scripts, retired artifacts)
 .scratch/
+
+# Local env files — never commit (removed 2026-12-02)
+.env
+.env.*
+!.env.example
